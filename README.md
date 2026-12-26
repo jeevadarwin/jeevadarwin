@@ -18,35 +18,30 @@
 
 ### Tech Stack
 
+### Tech Stack
+
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td align="center"><b>Web &amp; Backend</b></td>
+    <td align="center"><b>Web</b></td>
     <td align="center"><b>Systems &amp; Tools</b></td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=py,go,ts,js,html,css&perline=3" alt="Languages" />
+      <img src="https://skillicons.dev/icons?i=py,java,c,cpp&perline=2" alt="Languages" />
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=react,vite,tailwind,fastapi,nodejs,express&perline=3" alt="Web and Backend" />
+      <img src="https://skillicons.dev/icons?i=html,css&perline=2" alt="Web" />
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=linux,git,github,bash,vscode&perline=3" alt="Systems and Tools" />
+      <img src="https://skillicons.dev/icons?i=linux,git,github,vscode&perline=2" alt="Systems and Tools" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQLite-111827?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/LangGraph-111827?style=flat-square" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/Pydantic-111827?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/pytest-111827?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/GSAP-111827?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Netlify-111827?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
+  <sub>Focused on core fundamentals — actively expanding through projects.</sub>
 </p>
-
----
 
 ### Featured Projects
 
