@@ -45,12 +45,12 @@
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| **[sentinel_mesh](https://github.com/jeevadarwin/sentinel_mesh)** | Python, FastAPI, LangGraph, Pydantic, pytest | Autonomous 8-agent SOC platform with AbuseIPDB fallback, Commander debate & sandboxed containment ([Live Demo](https://sentinel-mesh-app.netlify.app)) |
-| **[Blackbox](https://github.com/jeevadarwin/Blackbox)** | Go 1.27 (stdlib, zero deps) | Interactive REPL diagnostics CLI for T0–T8 timing, HTTP/2 ALPN, TLS forensics & regression diffing |
-| **[OSINT](https://github.com/jeevadarwin/OSINT)** | React, TypeScript, Express, Tailwind, SQLite | Ethical Phase 1 dashboard for free-source email & username reconnaissance |
-| **[NeuralPath](https://github.com/jeevadarwin/NeuralPath)** | React (Vite), TypeScript, Tailwind, GSAP | Personalized, explainable AI learning companion built for the Vibe Coding Competition |
+| [**Node_Cloud**](https://github.com/jeevadarwin/Node_Cloud) | Python, FastAPI, Flutter, Go (Tailcat), SQLite | Local-first personal cloud & media server with single-QR pairing, Local HTTPS, ECDSA signing & built-in Tailcat P2P remote access ([v1.2.0](https://github.com/jeevadarwin/Node_Cloud/releases/tag/v1.2.0)) |
+| [**sentinel_mesh**](https://github.com/jeevadarwin/sentinel_mesh) | Python, FastAPI, LangGraph, Pydantic, pytest | Autonomous 8-agent SOC platform with AbuseIPDB fallback, Commander debate & sandboxed containment ([Live Demo](<YOUR_LIVE_DEMO_URL>)) |
+| [**Blackbox**](https://github.com/jeevadarwin/Blackbox) | Go 1.27 (stdlib, zero deps) | Multi-hop diagnostics CLI & REPL for T0–T8 timing, HTTP/2 & HTTP/3 QUIC probing, TLS forensics & `compare` diffing |
+| [**OSINT**](https://github.com/jeevadarwin/OSINT) | React, TypeScript, Express, Tailwind, SQLite | Ethical Phase 1 dashboard for free-source email & username reconnaissance |
+| [**NeuralPath**](https://github.com/jeevadarwin/NeuralPath) | React (Vite), TypeScript, Tailwind, GSAP | Personalized, explainable AI learning companion built for the Vibe Coding Competition |
 
----
 
 ### GitHub Stats
 
